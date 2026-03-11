@@ -1,0 +1,20 @@
+display:
+  width: 1800
+  height: 1400
+  fps: 60
+  show_debug_math: false  # Change to 'true' to see radar noise and vectors again!
+
+colors:
+  bg: [10, 15, 20]
+  grid: [20, 40, 30]
+  target: [255, 50, 50]
+  lock: [0, 255, 100]
+  missile: [255, 255, 255]
+  explosion: [255, 150, 0]
+  flare: [255, 255, 150]
+  text_color: [0, 255, 100]
+
+physics:
+  radar_noise: 25.0
+  missile_speed: 550.0
+  blast_radius: 35
